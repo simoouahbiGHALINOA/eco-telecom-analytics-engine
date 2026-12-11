@@ -1,43 +1,55 @@
-# ECO Telecom Analytics Engine
+<div align="center">
 
-A deterministic Go analytics engine for network utilization, service-level agreement (SLA) performance, incident rates, and per-site traffic trends.
+# eco-telecom-analytics-engine
 
-## Metrics
+**ECO-SYS | Telecom Analytics Engine**
 
-- Current utilization is calculated from the latest measurement for each site, weighted by site capacity.
-- SLA availability is weighted by the duration of each observed SLA window; compliance compares each window with its configured target.
-- Incident rate is the observed incident count per 1,000 subscribers. Open incidents are reported separately.
-- Network trends include ordered measurement points and first-to-latest utilization change in percentage points.
-- Invalid measurements, windows, duplicate IDs, and unknown site references are rejected.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine/blob/main/LICENSE)
+[![Technology: Go](https://img.shields.io/badge/Technology-Go-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine)
 
-## Run locally
+</div>
 
-Requires Go 1.25 or newer.
+---
+
+## Overview
+
+**eco-telecom-analytics-engine** is the ECO-SYS project for analytics and insights. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
+
+## Project layout
+
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Go**.
 
 ```powershell
-go run ./cmd/demo
-go run ./cmd/server
-```
-
-The server listens on `:8080` by default; set `HTTP_ADDR` to override it.
-
-```powershell
-curl.exe http://localhost:8080/health
-curl.exe http://localhost:8080/api/analytics
-```
-
-The server currently analyzes an in-memory sample dataset. Integrations can feed measured network and service data into `analyticsengine.Analyze`.
-
-## Validate
-
-```powershell
-gofmt -w .
-go vet ./...
 go test ./...
-go build ./...
 ```
 
-## Documentation
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-- [Architecture](docs/architecture.md)
-- [Project dashboard](docs/index.html)
+## ECO-SYS integration
+
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
+
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine/blob/main/LICENSE)
+
+</div>

@@ -75,3 +75,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-telecom-analytics-engine/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🗃️ Telecom Analytics Engine
+
+**About 📊:** Go telecom analytics for network utilization, SLA availability, 📈 incident rates, and site-level traffic trends. | ECO-SYS
+
+🧰 **Website:** [https://simoouahbighalinoa.github.io/eco-telecom-analytics-engine/](https://simoouahbighalinoa.github.io/eco-telecom-analytics-engine/)
+
+**Contribute 🍓:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+🦒 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
